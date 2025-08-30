@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "title": "The Power of Mindset",
+        "author": "Ing Davann",
+        "copies": 10,
+        "year": "2025",
+        "isbn": "ISBN0001"
+    },
+    {
+        "id": 2,
+        "title": "One way, one life",
+        "author": "Dannva Vann",
+        "copies": 19,
+        "year": "2023",
+        "isbn": "ISBN0002"
+    }
+]
